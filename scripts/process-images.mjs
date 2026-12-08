@@ -28,12 +28,13 @@ const WIDTHS = [400, 600, 800, 1200, 1800];
 const PADDING = 0.04;
 const WHITE = { r: 255, g: 255, b: 255, alpha: 1 };
 
-async function prepare(file) {
+async function prepare(file, crop) {
   const input = path.join(RAW_DIR, file);
 
-  // Pass 1: orientation + trim. Done as its own pass because sharp applies
-  // operations in a fixed internal order, not the order they are chained.
-  const rotated = await sharp(input).rotate().toBuffer();
+  // Pass 1: orientation + optional crop + trim. Done as its own pass because
+  // sharp applies operations in a fixed internal order, not the order chained.
+  let rotated = await sharp(input).rotate().toBuffer();
+  if (crop) rotated = await sharp(rotated).extract(crop).toBuffer();
   let trimmed;
   try {
     trimmed = await sharp(rotated).trim({ threshold: 12 }).toBuffer();
@@ -71,7 +72,7 @@ async function main() {
     }
     rawFiles.delete(art.file);
 
-    const base = await prepare(art.file);
+    const base = await prepare(art.file, art.crop);
     let large;
     for (const w of WIDTHS) {
       const out = path.join(OUT_DIR, `${art.slug}-${w}.webp`);

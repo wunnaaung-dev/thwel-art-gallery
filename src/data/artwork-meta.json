@@ -1,4 +1,19 @@
 {
+  "heart-for-ko": {
+    "width": 1400,
+    "height": 1620,
+    "blurDataURL": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAACwBQCdASoQABIAPu1iqU2ppaOiMAgBMB2JbACdMoR3JoHh/3nCQOIxe9VWx6rfcdGriH+W9AAAzjtXObF2ObS1i3OZ8C8cTXipl3aehggoyLIBoU9ToCduY020KZiAd0dtP/SqsUE3rBnHFshUnfdDXZB2mXoRA20uOODgaONYAnJF2bHOQXTm3quextB06FoOtDy2M+gfp01MzFiyYvjzXb2u0XgE7XqMgJK/YswZyjE1WJMAAA=="
+  },
+  "clay-blossom": {
+    "width": 1462,
+    "height": 2042,
+    "blurDataURL": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAADQBACdASoQABYAPu1iqU2ppaOiMAgBMB2JZACdDBACJGF/sTq6Yj36IBI5kB7J4AD9xLh8ua23EGHIilmcnz9wgwUE1Lp9gew8PhYQfi8EgFy/lXunEyY8/R8zQjTwyajh4Pp43IMeP+n/jZTysBxqGFUtGd7C+btYxsY954F/G2ZP+mcQoIon+NwRL0YyusQ8YQlxafu/jN8XFdE0GyotZ9iLVWSj48eUc1xeUIl2ewjSDzazeYK6Sm5gAA=="
+  },
+  "pink-heart": {
+    "width": 1373,
+    "height": 1718,
+    "blurDataURL": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAABQBACdASoQABQAPu1iqU2ppaOiMAgBMB2JbACdAYvWyaJLPgGHcBcrNXcAAPwpqhxlZm+U3VkdOFb7m8yFO9285QFIkc5Y0XPG+HbcTbSg5TOlIYZrBHVELLDhbguz24N3aIHm1fkhXO3BT7U89cm1/RXNMAxDpu8h08ItebXsbqXLOxGzXxCKroQoCo4e/XraiGb+pBbETCey0Z6F1VPN24H6GevGkh/FnNPV+qDfqtTiSZtjZvo5AAA="
+  },
   "lily-in-bloom": {
     "width": 1800,
     "height": 2342,

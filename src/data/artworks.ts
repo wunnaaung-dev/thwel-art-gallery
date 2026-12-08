@@ -12,9 +12,41 @@ export type Artwork = {
   tags: string[];
   /** Filename inside /raw */
   file: string;
+  /** Optional pixel box (of the EXIF-rotated original) to cut out before processing */
+  crop?: { left: number; top: number; width: number; height: number };
 };
 
 export const artworks: Artwork[] = [
+  {
+    slug: "heart-for-ko",
+    title: "Heart for Ko",
+    description: "A pink clay heart standing on a round base, lettered KO with tiny white hearts.",
+    date: "2026-12-08",
+    category: "Clay",
+    tags: ["clay", "heart", "sculpture"],
+    file: "photo_2026-12-08_21-44-32.jpg",
+    crop: { left: 290, top: 650, width: 1280, height: 1500 },
+  },
+  {
+    slug: "clay-blossom",
+    title: "Clay Blossom",
+    description: "A five-petal pale pink flower with a bright magenta centre, shaped by hand.",
+    date: "2026-12-08",
+    category: "Clay",
+    tags: ["clay", "flower", "sculpture"],
+    file: "photo_2026-12-08_21-44-35.jpg",
+    crop: { left: 255, top: 25, width: 1310, height: 1890 },
+  },
+  {
+    slug: "pink-heart",
+    title: "Pink Heart",
+    description: "A soft, open heart rolled from bright pink clay.",
+    date: "2026-12-08",
+    category: "Clay",
+    tags: ["clay", "heart", "miniature"],
+    file: "photo_2026-12-08_21-44-38.jpg",
+    crop: { left: 0, top: 560, width: 1245, height: 1590 },
+  },
   {
     slug: "lily-in-bloom",
     title: "Lily in Bloom",
